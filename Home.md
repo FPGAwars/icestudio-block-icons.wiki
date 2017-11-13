@@ -1,5 +1,8 @@
 # Index of Icons for our Icestudio blocks
 
+* [Bits]()
+* [Hearts]()
+
 
 ## Bits
 
