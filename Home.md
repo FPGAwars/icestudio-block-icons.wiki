@@ -1,6 +1,6 @@
 # Index of Icons for our Icestudio blocks
 
-* [Bits]()
+* [Bits](https://github.com/FPGAwars/Icestudio-block-icons/wiki#bits)
 * [Hearts]()
 
 
