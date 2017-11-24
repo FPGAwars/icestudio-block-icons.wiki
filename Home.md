@@ -17,3 +17,9 @@
 |-------|-------|
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Hearts/png/Heart_1Hz.png) | [Heart_1Hz.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Hearts/Heart_1Hz.svg) |
 
+
+## Logic gates
+
+|  Icon  |  Link  |
+|--------|--------|
+! ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/1de2e0546eeed054c6350cb641410ed32f810926/Logic_gates/png/not.png) | [](https://github.com/FPGAwars/Icestudio-block-icons/raw/1de2e0546eeed054c6350cb641410ed32f810926/Logic_gates/not.svg)  |
