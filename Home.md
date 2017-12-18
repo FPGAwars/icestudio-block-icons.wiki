@@ -23,3 +23,9 @@
 |  Icon  |  Link  |
 |--------|--------|
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/1de2e0546eeed054c6350cb641410ed32f810926/Logic_gates/png/not.png) | [not.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/1de2e0546eeed054c6350cb641410ed32f810926/Logic_gates/not.svg)  |
+
+## Servos
+
+|  Icon  |  Link  |
+|--------|--------|
+| ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/png/ServoTime-20ms.png) | [ServoTime-20ms.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/ServoTime-20ms.svg)  |
