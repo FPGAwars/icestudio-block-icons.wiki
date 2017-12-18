@@ -3,6 +3,7 @@
 * [Bits](https://github.com/FPGAwars/Icestudio-block-icons/wiki#bits)
 * [Hearts](https://github.com/FPGAwars/Icestudio-block-icons/wiki#hearts)
 * [Logic gates](https://github.com/FPGAwars/Icestudio-block-icons/wiki#logic-gates)
+* [Servos](https://github.com/FPGAwars/Icestudio-block-icons/wiki#servos)
 
 ## Bits
 
