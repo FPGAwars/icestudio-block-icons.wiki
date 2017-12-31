@@ -33,3 +33,5 @@
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/png/ServoTime-20ms.png) | [ServoTime-20ms.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/ServoTime-20ms.svg) |
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/png/ServoBit90-Futaba3003.png) | [ServoBit90-Futaba3003.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/ServoBit90-Futaba3003.svg) |
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/png/ServoBit90-EMAX-ES08A.png)  | [ServoBit90-Emax-ES08A.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/ServoBit90-Emax-ES08A.svg)  |
+| ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/png/ServoBit90-Tower-pro-SG90.png)  | [ServoBit90-Tower-pro-SG90.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/ServoBit90-Tower-pro-SG90.svg)  |
+
