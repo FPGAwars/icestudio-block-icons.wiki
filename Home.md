@@ -29,4 +29,4 @@
 
 |  Icon  |  Link  |
 |--------|--------|
-| ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/png/ServoTime-20ms.png) | [ServoTime-20ms.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/ServoTime-20ms.svg)  |
+| ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/png/ServoTime-20ms.png) | [ServoTime-20ms.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/ServoTime-20ms.svg)  | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/png/ServoBit90-Futaba3003.png) | [ServoBit90-Futaba3003.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/ServoBit90-Futaba3003.svg)
