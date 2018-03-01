@@ -29,6 +29,12 @@
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/1de2e0546eeed054c6350cb641410ed32f810926/Logic_gates/png/not.png) | [not.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/1de2e0546eeed054c6350cb641410ed32f810926/Logic_gates/not.svg)  |
 
 
+## Mux
+
+| Icon | Link |
+|------|------|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-2-1.svg?sanitize=true) | [Mux-2-1.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-2-1.svg) |
+
 ## Servos
 
 |  Icon  |  Link  |
