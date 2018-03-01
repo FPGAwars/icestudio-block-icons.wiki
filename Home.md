@@ -3,7 +3,7 @@
 * [Bits](#bits)
 * [Hearts](#hearts)
 * [Logic gates](#logic-gates)
-* [Muxes](#uxes)
+* [Muxes](#muxes)
 * [Servos](#servos)
 * [Turtle](#turtle)
 
