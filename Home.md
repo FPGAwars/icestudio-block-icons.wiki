@@ -34,6 +34,7 @@
 | Icon | Link |
 |------|------|
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-2-1.svg?sanitize=true) | [Mux-2-1.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-2-1.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-2-1-flip.svg?sanitize=true) | [Mux-2-1-flip.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-2-1-flip.svg)  |
 
 ## Servos
 
