@@ -3,6 +3,7 @@
 * [Bits](https://github.com/FPGAwars/Icestudio-block-icons/wiki#bits)
 * [Hearts](https://github.com/FPGAwars/Icestudio-block-icons/wiki#hearts)
 * [Logic gates](https://github.com/FPGAwars/Icestudio-block-icons/wiki#logic-gates)
+* [Muxes](#Muxes)
 * [Servos](https://github.com/FPGAwars/Icestudio-block-icons/wiki#servos)
 * [Turtle](https://github.com/FPGAwars/Icestudio-block-icons/wiki#turtle)
 
@@ -29,7 +30,7 @@
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/1de2e0546eeed054c6350cb641410ed32f810926/Logic_gates/png/not.png) | [not.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/1de2e0546eeed054c6350cb641410ed32f810926/Logic_gates/not.svg)  |
 
 
-## Mux
+## Muxes
 
 | Icon | Link |
 |------|------|
