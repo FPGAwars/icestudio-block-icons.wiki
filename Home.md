@@ -1,6 +1,7 @@
 # Index of Icons for Icestudio blocks
 
 * [Bits](#bits)
+* [Colors](#colors)
 * [Hearts](#hearts)
 * [Logic gates](#logic-gates)
 * [Muxes](#muxes)
@@ -14,6 +15,11 @@
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Bits/png/0-legs.png)  | [0-legs.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Bits/0-legs.svg)  |
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Bits/png/1-legs.png)  | [1-legs.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Bits/1-legs.svg)  |
 
+## Colors
+
+| Icon   | Link   |
+|----|----|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/RGB.svg?sanitize=true)  | [RGB.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/RGB.svg)  |
 
 ## Hearts
 
