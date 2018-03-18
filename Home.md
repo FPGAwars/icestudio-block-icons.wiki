@@ -24,7 +24,7 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Blue.svg?sanitize=true)  | [Blue.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Blue.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Green.svg?sanitize=true)  | [Green.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Green.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Cyan.svg?sanitize=true)  | [Cyan.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Cyan.svg)  |
-| ![](?sanitize=true)  | []()  |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Red.svg?sanitize=true)  | [Red.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Red.svg)  |
 | ![](?sanitize=true)  | []()  |
 | ![](?sanitize=true)  | []()  |
 | ![](?sanitize=true)  | []()  |
