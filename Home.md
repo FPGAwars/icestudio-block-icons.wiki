@@ -26,8 +26,8 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Cyan.svg?sanitize=true)  | [Cyan.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Cyan.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Red.svg?sanitize=true)  | [Red.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Red.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Magenta.svg?sanitize=true)  | [Magenta.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Magenta.svg)  |
-| ![](?sanitize=true)  | []()  |
-| ![](?sanitize=true)  | []()  |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Yellow.svg?sanitize=true)  | [Yellow.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Yellow.svg)  |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/White.svg?sanitize=true)  | [White.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/White.svg)  |
 
 ## Hearts
 
