@@ -59,6 +59,8 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-4-1-flip.svg?sanitize=true) | [Mux-4-1-flip.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-4-1-flip.svg)  |
 
 ## Screens
+| Icon  | Link |
+|-------|------|
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/png/Screen-1-red.png) | [Screen-1-red.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/Screen-1-red.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/png/Screen-2-red.png) | [Screen-2-red.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/Screen-2-red.svg) |
 
