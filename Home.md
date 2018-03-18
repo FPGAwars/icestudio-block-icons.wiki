@@ -5,6 +5,7 @@
 * [Hearts](#hearts)
 * [Logic gates](#logic-gates)
 * [Muxes](#muxes)
+* [Screens](#screens)
 * [Servos](#servos)
 * [Turtle](#turtle)
 
@@ -56,6 +57,11 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-2-1-flip.svg?sanitize=true) | [Mux-2-1-flip.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-2-1-flip.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-4-1.svg?sanitize=true) | [Mux-4-1.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-4-1.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-4-1-flip.svg?sanitize=true) | [Mux-4-1-flip.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-4-1-flip.svg)  |
+
+## Screens
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/png/Screen-1-red.png) | [Screen-1-red.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/Screen-1-red.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/png/Screen-2-red.png) | [Screen-2-red.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/Screen-2-red.svg) |
+
 
 ## Servos
 
