@@ -48,6 +48,11 @@
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Logic_gates/png/and.png) | [and.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Logic_gates/and.svg)   |
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/1de2e0546eeed054c6350cb641410ed32f810926/Logic_gates/png/not.png) | [not.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/1de2e0546eeed054c6350cb641410ed32f810926/Logic_gates/not.svg)  |
 
+## Motors
+
+| Icon  | Link |
+|-------|------|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Motors/MotorBit-SM-S4303R.svg?sanitize=true) | [MotorBit-SM-S4303R.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Motors/MotorBit-SM-S4303R.svg)
 
 ## Muxes
 
