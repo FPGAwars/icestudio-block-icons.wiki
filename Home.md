@@ -4,6 +4,7 @@
 * [Colors](#colors)
 * [Hearts](#hearts)
 * [Logic gates](#logic-gates)
+* [Motors](#motors)
 * [Muxes](#muxes)
 * [Screens](#screens)
 * [Servos](#servos)
