@@ -82,6 +82,12 @@
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/png/ServoBit90-EMAX-ES08A.png)  | [ServoBit90-Emax-ES08A.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/ServoBit90-Emax-ES08A.svg)  |
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/png/ServoBit90-Tower-pro-SG90.png)  | [ServoBit90-Tower-pro-SG90.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Servos/ServoBit90-Tower-pro-SG90.svg)  |
 
+## Table
+
+|  Icon  |  Link  |
+|--------|--------|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Table/table-4x3.svg?sanitize=true) | [table-4x3.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Table/table-4x3.svg) |
+
 ## Turtle
 
 |  Icon  |  Link  |
