@@ -8,6 +8,7 @@
 * [Muxes](#muxes)
 * [Screens](#screens)
 * [Servos](#servos)
+* [Table](#table)
 * [Turtle](#turtle)
 
 ## Bits
