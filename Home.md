@@ -52,9 +52,9 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/not.svg?sanitize=1) | [not.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/not.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/or.svg?sanitize=1) | [or.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/or.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/nand.svg?sanitize=1) | [nand.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/nand.svg) |
-| ![](?sanitize=1) | []() |
-| ![](?sanitize=1) | []() |
-| ![](?sanitize=1) | []() |
+| ![https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/nor.svg](?sanitize=1) | [nor.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/nor.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/xor.svg?sanitize=1) | [xor.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/xor.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/xnor.svg?sanitize=1) | [xnor.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/xnor.svg) |
 
 ## Motors
 
