@@ -71,6 +71,15 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-4-1.svg?sanitize=true) | [Mux-4-1.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-4-1.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-4-1-flip.svg?sanitize=true) | [Mux-4-1-flip.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Mux/Mux-4-1-flip.svg)  |
 
+## Numbers
+
+| Icon | Link |
+|------|------|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/Constant-k.svg?sanitize=true) | [Constant-k.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/Constant-k.svg) |
+| ![](?sanitize=true) | []() |
+| ![](?sanitize=true) | []() |
+| ![](?sanitize=true) | []() |
+
 ## Screens
 | Icon  | Link |
 |-------|------|
