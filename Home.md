@@ -6,6 +6,7 @@
 * [Logic gates](#logic-gates)
 * [Motors](#motors)
 * [Muxes](#muxes)
+* [Numbers](#numbers)
 * [Screens](#screens)
 * [Servos](#servos)
 * [Table](#table)
