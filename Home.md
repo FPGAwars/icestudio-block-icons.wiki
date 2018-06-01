@@ -79,8 +79,8 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/Constant-k.svg?sanitize=true) | [Constant-k.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/Constant-k.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/02-Bits/0.svg?sanitize=true) | [0.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/02-Bits/0.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/02-Bits/3.svg?sanitize=true) | [3.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/02-Bits/3.svg) |
-| ![](?sanitize=true) | []() |
-| ![](?sanitize=true) | []() |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/04-Bits/0.svg?sanitize=true) | [0.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/04-Bits/0.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/04-Bits/15.svg?sanitize=true) | [15.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/04-Bits/15.svg) |
 
 ## Screens
 | Icon  | Link |
