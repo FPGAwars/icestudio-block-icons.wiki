@@ -82,9 +82,9 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/04-Bits/0.svg?sanitize=true) | [0.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/04-Bits/0.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/04-Bits/15.svg?sanitize=true) | [15.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/04-Bits/15.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/0.svg?sanitize=true) | [0.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/0.svg) |
-| ![](?sanitize=true) | []() |
-| ![](?sanitize=true) | []() |
-| ![](?sanitize=true) | []() |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/85.svg?sanitize=true) | [85.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/85.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/170.svg?sanitize=true) | [170.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/170.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/255.svg?sanitize=true) | [255.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/255.svg) |
 
 ## Screens
 | Icon  | Link |
