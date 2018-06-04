@@ -20,6 +20,14 @@
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Bits/png/1-legs.png)  | [1-legs.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Bits/1-legs.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Bits/X-legs.svg?sanitize=1) | [X-legs.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Bits/X-legs.svg)
 
+## Bus
+
+| Icon   | Link   |
+|----|----|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Bus/joiner.svg?sanitize=true)  | [joiner.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Bus/joiner.svg)  |
+| ![]()  | []()  |
+
+
 ## Colors
 
 | Icon   | Link   |
