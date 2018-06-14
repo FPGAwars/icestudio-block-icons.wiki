@@ -58,6 +58,7 @@
 |  Icon  |  Link  |
 |--------|--------|
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Logic_gates/and.svg?sanitize=1) | [and.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Logic_gates/and.svg)   |
+| ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Logic_gates/and3.svg?sanitize=1) | [and3.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Logic_gates/and3.svg)   |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/not.svg?sanitize=1) | [not.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/not.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/or.svg?sanitize=1) | [or.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/or.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/nand.svg?sanitize=1) | [nand.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/nand.svg) |
