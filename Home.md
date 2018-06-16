@@ -59,7 +59,7 @@
 | Icon  | Link  |
 |-------|-------|
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/pre-academy/00-observer.svg?sanitize=true) | [00-observer.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/pre-academy/00-observer.svg) |
-| ![]() | [](?sanitize=true) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/pre-academy/01-Cadet-candidate.svg?sanitize=true) | [01-Cadet-candidate.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/pre-academy/01-Cadet-candidate.svg) |
 
 
 
