@@ -50,6 +50,14 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Hearts/Heart_VGA.svg?sanitize=true) | [Heart_VGA.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Hearts/Heart_VGA.svg) |
 
 
+## Jedi HW Academy
+
+### Pre-Academy
+
+| Icon  | Link  |
+|-------|-------|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/pre-academy/00-observer.svg?sanitize=true) | [00-observer.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/pre-academy/00-observer.svg) |
+| ![]() | [](?sanitize=true) |
 
 
 
