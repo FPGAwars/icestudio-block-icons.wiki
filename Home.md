@@ -3,6 +3,8 @@
 * [Bits](#bits)
 * [Colors](#colors)
 * [Hearts](#hearts)
+* [Jedi HW Academy](#jedi-hw-academy)
+  * []()
 * [Logic gates](#logic-gates)
 * [Motors](#motors)
 * [Muxes](#muxes)
