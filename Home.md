@@ -67,10 +67,17 @@
 |-------|-------|
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/02-Cadet.svg?sanitize=true) | [02-Cadet.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/02-Cadet.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/03-Level1-Cadet.svg?sanitize=true) | [03-Level1-Cadet.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/03-Level1-Cadet.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/04-Level2-Cadet.svg?sanitize=true) | [04-Level2-Cadet.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/04-Level2-Cadet.svg) |
+| ![](?sanitize=true) | []() |
+| ![](?sanitize=true) | []() |
+| ![](?sanitize=true) | []() |
+| ![](?sanitize=true) | []() |
 
 ### Second Course
 | Icon  | Link  |
 |-------|-------|
+| ![](?sanitize=true) | []() |
+| ![](?sanitize=true) | []() |
 | ![](?sanitize=true) | []() |
 | ![](?sanitize=true) | []() |
 
