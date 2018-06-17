@@ -5,6 +5,7 @@
 * [Hearts](#hearts)
 * [Jedi HW Academy](#jedi-hw-academy)
   * [Pre-Academy](#pre-academy)
+  * [First Course](#first-course)
 * [Logic gates](#logic-gates)
 * [Motors](#motors)
 * [Muxes](#muxes)
