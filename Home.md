@@ -80,8 +80,8 @@
 |-------|-------|
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/10-Padawan.svg?sanitize=true) | [10-Padawan.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/10-Padawan.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/11-Padawan-N1.svg?sanitize=true) | [11-Padawan-N1.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/11-Padawan-N1.svg) |
-| ![](?sanitize=true) | []() |
-| ![](?sanitize=true) | []() |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/12-Padawan-N2.svg?sanitize=true) | [12-Padawan-N2.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/12-Padawan-N2.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/13-Padawan-N3.svg?sanitize=true) | [13-Padawan-N3.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/13-Padawan-N3.svg) |
 | ![](?sanitize=true) | []() |
 | ![](?sanitize=true) | []() |
 | ![](?sanitize=true) | []() |
