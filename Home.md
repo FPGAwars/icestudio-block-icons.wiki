@@ -69,7 +69,7 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/03-Level1-Cadet.svg?sanitize=true) | [03-Level1-Cadet.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/03-Level1-Cadet.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/04-Level2-Cadet.svg?sanitize=true) | [04-Level2-Cadet.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/04-Level2-Cadet.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/05-Level3-Cadet.svg?sanitize=true) | [05-Level3-Cadet.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/05-Level3-Cadet.svg) |
-| ![](?sanitize=true) | []() |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/06-Padawan-candidate.svg?sanitize=true) | [06-Padawan-candidate.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/06-Padawan-candidate.svg) |
 | ![](?sanitize=true) | []() |
 | ![](?sanitize=true) | []() |
 
