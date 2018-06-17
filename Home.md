@@ -61,7 +61,17 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/pre-academy/00-observer.svg?sanitize=true) | [00-observer.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/pre-academy/00-observer.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/pre-academy/01-Cadet-candidate.svg?sanitize=true) | [01-Cadet-candidate.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/pre-academy/01-Cadet-candidate.svg) |
 
+### First Course
+| Icon  | Link  |
+|-------|-------|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/02-Cadet.svg?sanitize=true) | [02-Cadet.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/02-Cadet.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/03-Level1-Cadet.svg?sanitize=true) | [03-Level1-Cadet.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/03-Level1-Cadet.svg) |
 
+### Second Course
+| Icon  | Link  |
+|-------|-------|
+| ![](?sanitize=true) | []() |
+| ![](?sanitize=true) | []() |
 
 ## Logic gates
 
