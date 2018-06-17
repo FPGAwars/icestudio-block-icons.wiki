@@ -6,6 +6,7 @@
 * [Jedi HW Academy](#jedi-hw-academy)
   * [Pre-Academy](#pre-academy)
   * [First Course](#first-course)
+  * [Second Course](#second-course)
 * [Logic gates](#logic-gates)
 * [Motors](#motors)
 * [Muxes](#muxes)
