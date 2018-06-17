@@ -72,6 +72,7 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/06-Padawan-candidate.svg?sanitize=true) | [06-Padawan-candidate.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/06-Padawan-candidate.svg) |
 | ![](?sanitize=true) | []() |
 | ![](?sanitize=true) | []() |
+| ![](?sanitize=true) | []() |
 
 ### Second Course
 | Icon  | Link  |
