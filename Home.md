@@ -13,6 +13,7 @@
 * [Numbers](#numbers)
 * [Screens](#screens)
 * [Servos](#servos)
+* [Stars](#stars)
 * [Table](#table)
 * [Turtle](#turtle)
 
