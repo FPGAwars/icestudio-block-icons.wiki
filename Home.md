@@ -134,6 +134,11 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/png/Screen-1-red.png) | [Screen-1-red.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/Screen-1-red.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/png/Screen-2-red.png) | [Screen-2-red.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Screens/Screen-2-red.svg) |
 
+## Stars
+
+|  Icon  |  Link  |
+|--------|--------|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Stars/star-5p.svg?sanitize=true)  | [star-5p.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Stars/star-5p.svg)       |
 
 ## Servos
 
