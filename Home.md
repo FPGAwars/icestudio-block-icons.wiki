@@ -3,6 +3,7 @@
 * [Bits](#bits)
 * [Bus](#bus)
 * [Colors](#colors)
+* [Comparations](#comparations)
 * [Hearts](#hearts)
 * [Jedi HW Academy](#jedi-hw-academy)
   * [Pre-Academy](#pre-academy)
