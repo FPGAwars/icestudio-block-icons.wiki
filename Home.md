@@ -48,6 +48,12 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Yellow.svg?sanitize=true)  | [Yellow.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/Yellow.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/White.svg?sanitize=true)  | [White.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Colors/White.svg)  |
 
+## Comparations
+
+| Icon  | Link  |
+|-------|-------|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Comparations/is_2.svg?sanitize=true) | [is_2.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Comparations/is_2.svg) |
+
 ## Hearts
 
 | Icon  | Link  |
