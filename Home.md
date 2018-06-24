@@ -1,6 +1,7 @@
 # Index of Icons for Icestudio blocks
 
 * [Bits](#bits)
+* [Bus](#bus)
 * [Colors](#colors)
 * [Hearts](#hearts)
 * [Jedi HW Academy](#jedi-hw-academy)
