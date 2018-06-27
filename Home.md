@@ -24,8 +24,7 @@
 
 | Icon   | Link   |
 |----|----|
-| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Avatar/png/obijuan.png)  | 
-[Obijuan.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Avatar/Obijuan.svg)  |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Avatar/png/obijuan.png)  | [Obijuan.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Avatar/Obijuan.svg)  |
 
 ## Bits
 
