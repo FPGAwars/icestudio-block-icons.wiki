@@ -14,6 +14,7 @@
 * [Motors](#motors)
 * [Muxes](#muxes)
 * [Numbers](#numbers)
+* [Robots](#robots)
 * [Screens](#screens)
 * [Servos](#servos)
 * [Stars](#stars)
