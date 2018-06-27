@@ -182,3 +182,6 @@
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Turtle/png/Turtle.png) | [Turtle.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Turtle/Turtle.svg) |
 
 
+# Credits
+
+* **Robot-1-face**, By Bilboq - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=1118420
