@@ -148,6 +148,12 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/170.svg?sanitize=true) | [170.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/170.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/255.svg?sanitize=true) | [255.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/08-Bits/255.svg) |
 
+## Robots
+
+| Icon  | Link |
+|-------|------|
+! ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Robots/Robot-face-1.svg?sanitize=true) | [Robot-face-1.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Robots/Robot-face-1.svg) |
+
 ## Screens
 | Icon  | Link |
 |-------|------|
