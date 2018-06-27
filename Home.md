@@ -1,5 +1,6 @@
 # Index of Icons for Icestudio blocks
 
+* [Avatars](#avatars)
 * [Bits](#bits)
 * [Bus](#bus)
 * [Colors](#colors)
@@ -18,6 +19,9 @@
 * [Stars](#stars)
 * [Table](#table)
 * [Turtle](#turtle)
+
+## Avatars
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Avatar/Obijuan.svg?sanitize=true)  | [Obijuan.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Avatar/Obijuan.svg)  |
 
 ## Bits
 
