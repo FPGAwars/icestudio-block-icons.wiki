@@ -3,6 +3,7 @@
 * [Avatars](#avatars)
 * [Bits](#bits)
 * [Bus](#bus)
+* [Circuit Scramble](#circuit-scramble)
 * [Colors](#colors)
 * [Comparations](#comparations)
 * [Hearts](#hearts)
