@@ -42,6 +42,11 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Bus/joiner.svg?sanitize=true)  | [joiner.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Bus/joiner.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Bus/splitter.svg?sanitize=true)  | [splitter.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Bus/splitter.svg)  |
 
+## Circuit scramble
+| Icon   | Link   |
+|----|----|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Circuit-scramble/AND-cs.svg?sanitize=true)  | [AND-cs.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Circuit-scramble/AND-cs.svg)  |
+
 
 ## Colors
 
