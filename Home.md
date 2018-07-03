@@ -47,6 +47,13 @@
 | Icon   | Link   |
 |----|----|
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Circuit-scramble/AND-cs.svg?sanitize=true)  | [AND-cs.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Circuit-scramble/AND-cs.svg)  |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Circuit-scramble/OR-cs.svg?sanitize=true)  | [OR-cs.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Circuit-scramble/OR-cs.svg)  |
+| ![](?sanitize=true)  | []()  |
+| ![](?sanitize=true)  | []()  |
+| ![](?sanitize=true)  | []()  |
+| ![](?sanitize=true)  | []()  |
+
+
 
 
 ## Colors
