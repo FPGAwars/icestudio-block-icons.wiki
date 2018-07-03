@@ -205,3 +205,4 @@
 # Credits
 
 * **Robot-1-face**, By Bilboq - Own work, Public Domain, https://commons.wikimedia.org/w/index.php?curid=1118420
+* Circuit Scrable logic gates: Or, Xor, Switch and Inverter, by [Federico Coca](https://github.com/fgcoca) (fgcoca)
