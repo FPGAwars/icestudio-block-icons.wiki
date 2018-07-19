@@ -121,7 +121,7 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/14-Aspirante-a-jedi.svg?sanitize=true) | [14-Aspirante-a-jedi.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/14-Aspirante-a-jedi.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/15-Aspirante-a-jedi-N1.svg?sanitize=true) | [15-Aspirante-a-jedi-N1.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/15-Aspirante-a-jedi-N1.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/16-Aspirante-a-jedi-N2.svg?sanitize=true) | [16-Aspirante-a-jedi-N2.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/16-Aspirante-a-jedi-N2.svg) |
-| ![](?sanitize=true) | []() |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/17-Aspirante-a-jedi-N3.svg?sanitize=true) | [17-Aspirante-a-jedi-N3.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Second-course/17-Aspirante-a-jedi-N3.svg) |
 
 
 
