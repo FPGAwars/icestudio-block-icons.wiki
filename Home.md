@@ -133,11 +133,16 @@
 | ![](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Logic_gates/and3.svg?sanitize=1) | [and3.svg](https://github.com/FPGAwars/Icestudio-block-icons/raw/master/Logic_gates/and3.svg)   |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/not.svg?sanitize=1) | [not.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/not.svg)  |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/or.svg?sanitize=1) | [or.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/or.svg) |
-| ![](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/or3.svg?sanitize=true) |  [or3.svg](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/or3.svg) | **Puerta Or** de 3 entradas |
+| ![](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/or3.svg?sanitize=true) |  [or3.svg](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/or3.svg) | **Puerta OR** de 3 entradas |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/nand.svg?sanitize=1) | [nand.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/nand.svg) |
+| ![](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/nand3.svg?sanitize=true) |  [nand.svg](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/nand3.svg) | **Puerta NAND** de 3 entradas |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/nor.svg?sanitize=1) | [nor.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/nor.svg) |
+| ![](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/nor3.svg?sanitize=true) |  [nor3.svg](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/nor3.svg) | **Puerta NOR** de 3 entradas |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/xor.svg?sanitize=1) | [xor.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/xor.svg) |
+| ![](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/xor3.svg?sanitize=true) |  [xor3.svg](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/xor3.svg) | **Puerta XOR** de 3 entradas |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/xnor.svg?sanitize=1) | [xnor.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logic_gates/xnor.svg) |
+| ![](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/xnor3.svg?sanitize=true) |  [xnor3.svg](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/xnor3.svg) | **Puerta XNOR** de 3 entradas |
+
 
 ## Motors
 
