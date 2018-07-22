@@ -11,6 +11,7 @@
   * [Pre-Academy](#pre-academy)
   * [First Course](#first-course)
   * [Second Course](#second-course)
+  * [Third Course](#third-course)
 * [Logic gates](#logic-gates)
 * [Motors](#motors)
 * [Muxes](#muxes)
@@ -110,6 +111,7 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/07-Level1-Padawan-candidate.svg?sanitize=true) | [07-Level1-Padawan-candidate.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/07-Level1-Padawan-candidate.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/08-Level2-Padawan-candidate.svg?sanitize=true) | [08-Level2-Padawan-candidate.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/08-Level2-Padawan-candidate.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/09-Level3-Padawan-candidate.svg?sanitize=true) | [09-Level3-Padawan-candidate.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/First-course/09-Level3-Padawan-candidate.svg) |
+| ![](https://github.com/fgcoca/FPGAs/blob/master/Courses/icons/First-course.svg?sanitize=true) | [First-course.svg](https://github.com/fgcoca/FPGAs/blob/master/Courses/icons/First-course.svg) |
 
 ### Second Course
 | Icon  | Link  |
