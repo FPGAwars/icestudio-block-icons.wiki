@@ -93,6 +93,7 @@
 |-------|------|
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logos/FPGAwars_logo.svg?sanitize=true) | [FPGAwars_logo.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logos/FPGAwars_logo.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logos/obijuan-academy.svg?sanitize=true) | [obijuan-academy.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logos/obijuan-academy.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logos/Jedi-knight-logo.svg?sanitize=true) | [Jedi-knight-logo.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logos/Jedi-knight-logo.svg) | 
 
 
 
