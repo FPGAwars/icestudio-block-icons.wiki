@@ -4,3 +4,4 @@
 [Avatars](https://github.com/FPGAwars/icestudio-block-icons/wiki/Avatars)  
 [Bits](https://github.com/FPGAwars/icestudio-block-icons/wiki/Bits)  
 [Bus](https://github.com/FPGAwars/icestudio-block-icons/wiki/BUS)  
+[Circuit Scramble](https://github.com/FPGAwars/icestudio-block-icons/wiki/Circuit-Scrable)
