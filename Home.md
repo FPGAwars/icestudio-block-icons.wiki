@@ -132,6 +132,13 @@
 | ![](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/xnor3.svg?sanitize=true) |  [xnor3.svg](https://github.com/fgcoca/FPGAs/blob/master/Logic-Gates/iconos/xnor3.svg) | **Puerta XNOR** de 3 entradas |
 
 
+## Logos
+| Icon  | Link |
+|-------|------|
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logos/FPGAwars_logo.svg?sanitize=true) | [FPGAwars_logo.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Logos/FPGAwars_logo.svg) |
+
+
+
 ## Motors
 
 | Icon  | Link |
