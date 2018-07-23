@@ -1,6 +1,6 @@
 # Index of Icons for Icestudio blocks
 
-* [Avatars](#avatars)
+* [Avatars](https://github.com/FPGAwars/icestudio-block-icons/wiki/Avatars)
 * [Bits](#bits)
 * [Bus](#bus)
 * [Circuit Scramble](#circuit-scramble)
