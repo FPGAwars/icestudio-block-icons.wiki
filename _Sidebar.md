@@ -1,4 +1,4 @@
 [Home](https://github.com/FPGAwars/icestudio-blocks/wiki)  
-[Avatars](https://github.com/FPGAwars/icestudio-block-icons/wiki/Avatars)
+[Avatars](https://github.com/FPGAwars/icestudio-block-icons/wiki/Avatars)  
 [Bits](https://github.com/FPGAwars/icestudio-block-icons/wiki/Bits)  
 
