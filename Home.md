@@ -1,6 +1,5 @@
 # Index of Icons for Icestudio blocks
 
-* [Circuit Scramble](#circuit-scramble)
 * [Colors](#colors)
 * [Comparations](#comparations)
 * [Hearts](#hearts)
