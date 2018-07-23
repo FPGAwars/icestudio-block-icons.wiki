@@ -11,6 +11,7 @@
   * [Second Course](#second-course)
   * [Third Course](#third-course)
 * [Logic gates](#logic-gates)
+* [Logos](#logos)
 * [Motors](#motors)
 * [Muxes](#muxes)
 * [Numbers](#numbers)
