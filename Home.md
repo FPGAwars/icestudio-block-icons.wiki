@@ -117,8 +117,8 @@
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/7Seg/1-7seg.svg?sanitize=true) | [1-7seg.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/7Seg/1-7seg.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/7Seg/2-7seg.svg?sanitize=true) | [2-7seg.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/7Seg/2-7seg.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/7Seg/3-7seg.svg?sanitize=true) | [3-7seg.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/7Seg/3-7seg.svg) |
-| ![](?sanitize=true) | []() |
-| ![](?sanitize=true) | []() |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/7Seg/4-7seg.svg?sanitize=true) | [4-7seg.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/7Seg/4-7seg.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/7Seg/5-7seg.svg?sanitize=true) | [5-7seg.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Numbers/7Seg/5-7seg.svg) |
 | ![](?sanitize=true) | []() |
 | ![](?sanitize=true) | []() |
 | ![](?sanitize=true) | []() |
