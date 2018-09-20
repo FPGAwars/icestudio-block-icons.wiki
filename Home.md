@@ -56,6 +56,10 @@
 | Icon  | Link  |
 |-------|-------|
 | ![](https://github.com/fgcoca/FPGAs/blob/master/Courses/icons/Third-course.svg?sanitize=true) | [Third-course.svg](https://github.com/fgcoca/FPGAs/blob/master/Courses/icons/Third-course.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Third-course/18-Jedi.svg?sanitize=true) | [18-Jedi.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Third-course/18-Jedi.svg) |
+
+
+
 
 ## Logic gates
 
