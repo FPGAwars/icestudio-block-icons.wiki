@@ -57,6 +57,9 @@
 |-------|-------|
 | ![](https://github.com/fgcoca/FPGAs/blob/master/Courses/icons/Third-course.svg?sanitize=true) | [Third-course.svg](https://github.com/fgcoca/FPGAs/blob/master/Courses/icons/Third-course.svg) |
 | ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Third-course/18-Jedi.svg?sanitize=true) | [18-Jedi.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Third-course/18-Jedi.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Third-course/19-Jedi-N1.svg?sanitize=true) | [19-Jedi-N1.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Third-course/19-Jedi-N1.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Third-course/20-Jedi-N2.svg?sanitize=true) | [20-Jedi-N2.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Third-course/20-Jedi-N2.svg) |
+| ![](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Third-course/21-Jedi-N3.svg?sanitize=true) | [21-Jedi-N3.svg](https://github.com/FPGAwars/icestudio-block-icons/raw/master/Jedi-HW-academy/Third-course/21-Jedi-N3.svg) |
 
 
 
